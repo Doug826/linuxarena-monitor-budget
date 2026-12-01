@@ -75,7 +75,7 @@ The data come from the LinuxArena public mirror, revision 2fd29f9c7bc190fb873bd7
 This study differs in working at the action level, holding out whole environments and measuring the review workload a fixed cutoff creates in each one.
 
 
-I used ChatGPT and Claude to help with research design, code, cross-checks and drafting.
+I used Claude to help with research design, code and drafting.
 
 ## Licence and citation
 

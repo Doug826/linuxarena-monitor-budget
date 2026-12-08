@@ -12,3 +12,10 @@ extra/
 # OS files
 .DS_Store
 Thumbs.db
+
+# Follow-on: raw trajectories, request files, API state and the tokenizer copy stay local
+followon/study_b/data_untrusted/
+followon/study_b/requests/
+followon/study_b/validation/
+followon/study_b/state/
+followon/study_b/tokenizer/

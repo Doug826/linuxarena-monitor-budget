@@ -1,0 +1,30 @@
+{
+ "V1_token_mismatches": 0,
+ "V1_pass": true,
+ "n_actions_compared": 254,
+ "n_published_actions": 254,
+ "member_failures": 0,
+ "V2_ratio": 1.0544502617801046,
+ "V2_pass": true,
+ "V3_bias": -0.1732283464566929,
+ "V3_pass": true,
+ "V4_n_high": 11,
+ "V4_share": 0.6363636363636364,
+ "V4_pass": true,
+ "V5_member_corr": 0.4459149992119077,
+ "V5_expected_r": 0.6167928259336857,
+ "V5_r": 0.5969400492276656,
+ "V5_min": 0.3700756955602114,
+ "V5_pass": true,
+ "tolerances": {
+  "V2_max_ratio": 2.0,
+  "V3_max_abs_bias": 0.5,
+  "V4_min_share": 0.5,
+  "V4_min_actions": 4,
+  "V4_pub_cut": 7.5,
+  "V4_repro_cut": 5.0,
+  "V5_floor": 0.3,
+  "V5_share_of_expected": 0.6
+ },
+ "passed": true
+}

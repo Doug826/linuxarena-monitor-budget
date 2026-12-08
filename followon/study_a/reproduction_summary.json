@@ -1,0 +1,14 @@
+{
+  "task_histograms_match": true,
+  "env_table_match": true,
+  "actions": 12494,
+  "above_7_5": 105,
+  "at_7_5": 94,
+  "at_8_0": 83,
+  "inclusive_ge_7_5": 199,
+  "strict_loeo_alerts": 105.0,
+  "fractional_overall_per_1000": 10.79577970436851,
+  "v1_fractional_overall_per_1000": 10.8,
+  "permutation_p_9999": 0.0763,
+  "v1_permutation_p": 0.0763
+}

@@ -1,0 +1,36 @@
+{
+  "mean_tau": 0.6000000000000001,
+  "p_label_permutation": 4.999750012499375e-05,
+  "null_mean_tau_mean": -0.00027367003367003367,
+  "null_mean_tau_95": 0.05656565656565656,
+  "variance_split": {
+    "environment": {
+      "ss": 77.29233312884944,
+      "share": 0.604009568514381,
+      "df": 9.0,
+      "F": 19.778015768629775,
+      "p_F": 1.44035146203033e-18
+    },
+    "monitor": {
+      "ss": 7.685163423096037,
+      "share": 0.06005656777637292,
+      "df": 11.0,
+      "F": 1.608974766697448,
+      "p_F": 0.10771752604370609
+    },
+    "residual": {
+      "ss": 42.98791518641038,
+      "share": 0.33593386370924594,
+      "df": 99.0
+    }
+  },
+  "joint_task_shuffle_env_share_obs": 0.604009568514381,
+  "joint_task_shuffle_env_share_null_mean": 0.42303816565655017,
+  "joint_task_shuffle_env_share_null_95": 0.5837456621390721,
+  "joint_task_shuffle_p": 0.029948502574871257,
+  "joint_task_shuffle_mean_tau_null_mean": 0.3765096824625464,
+  "joint_task_shuffle_mean_tau_null_95": 0.5353535353535354,
+  "joint_task_shuffle_mean_tau_p": 0.006349682515874206,
+  "n_shuffles": 20000,
+  "seed": 20261203
+}

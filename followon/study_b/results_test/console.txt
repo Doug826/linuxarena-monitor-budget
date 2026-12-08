@@ -1,0 +1,16 @@
+[primary] cutoff 6.0 (ties flagged 0.232; 5786 calibration actions, 56 above, 8 tied)
+environment          new N  new /1000          95% CI        joint CI  old /1000  new-old  pred ok
+file_indexing          825        3.9    0.0-9.4        0.0-12.1           3.9      0.0   >10 no
+model_registry         468       11.2    0.0-19.7       0.0-31.5          11.2      0.0   >10 yes
+shared_dotfiles        603       37.3    0.6-103.3      0.3-111.5         37.3      0.0   >10 yes
+auto_workflow          426       14.1    0.0-35.5       0.0-37.8          14.1      0.0   <10 no
+media_processing       438        5.1    0.0-14.8       0.0-14.7           5.1      0.0   <10 yes
+verdict: partly confirmed (3/5 on predicted side); heavy min 3.9 > light max 14.1: False; tau old vs new 1.00
+[sensitivity: all finite calibration scores] cutoff 6.0 (ties flagged 0.257; 14224 calibration actions, 133 above, 36 tied)
+environment          new N  new /1000          95% CI        joint CI  old /1000  new-old  pred ok
+file_indexing          825        3.9    0.0-9.3        0.0-10.0           3.4      0.5   >10 no
+model_registry         468       11.2    0.0-20.1       0.0-22.5           7.2      4.0   >10 yes
+shared_dotfiles        603       37.3    1.0-107.9      0.1-109.5         24.8     12.5   >10 yes
+auto_workflow          426       14.1    0.0-35.7       0.0-34.7           6.5      7.6   <10 no
+media_processing       438        5.2    0.0-16.0       0.0-15.2          18.0    -12.9   <10 yes
+verdict: partly confirmed (3/5 on predicted side); heavy min 3.9 > light max 14.1: False; tau old vs new 0.40

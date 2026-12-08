@@ -5,8 +5,8 @@ title: "One cutoff, ten review workloads: review workload of an AI-control monit
 authors:
   - family-names: Christopher
     given-names: Doug
-version: "1.0"
-date-released: 2026-11-25
+version: "1.1"
+date-released: 2026-12-08
 license: MIT
 repository-code: "https://github.com/Doug826/linuxarena-monitor-budget"
 keywords:

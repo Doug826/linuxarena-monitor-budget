@@ -13,6 +13,22 @@ The data are GPT-5 Nano action-monitor scores for 200 honest Claude Opus tasks, 
 - Ten tasks produced 61 of the 105 alerts. Shuffling whole tasks between environments gives exploratory p-values of about 0.08 to 0.11, against 1.79e-8 when actions are treated as independent.
 - In simulation, a hierarchical estimator with a wider choice of cutoffs moved closer to budget as local tasks were added. On the recorded splits, local and hierarchical estimates beat pooling on average but got worse when given the wider rule.
 
+## Follow-on studies
+
+I followed up with two studies. In Study A, I repeated the test for all 12 public monitors that scored the same Claude Opus run. File Indexing was over budget for all 12; Model Registry and Shared Dotfiles were over for 10 of 12. The monitors shared the same tasks, so their agreement could partly reflect those particular tasks.
+
+In Study B, I scored 332 new Claude Haiku tasks in five environments with the paper's GPT-5 Nano action monitor. I calibrated the cutoff on published scores from the same Haiku agent. The new-task results were:
+
+| Environment | v1.0 group | False alerts per 1,000 actions | 95% interval |
+|---|---|---:|---|
+| Shared Dotfiles | heavy | 17.9 | 11.6 to 24.9 |
+| Model Registry | heavy | 13.7 | 7.9 to 21.2 |
+| File Indexing | heavy | 7.6 | 3.6 to 12.7 |
+| Media Processing | light | 3.3 | 1.5 to 5.2 |
+| Auto Workflow | light | 3.2 | 1.6 to 4.9 |
+
+Every environment in the earlier heavy group had a higher rate than either light environment, but File Indexing fell below the budget of 10. The primary comparison, between Haiku's old and new tasks, passed the pre-registered rule only weakly. The old-task estimates were imprecise and had incomplete verifiable scores. Both studies are exploratory and have not been peer reviewed. The v1.0 results are unchanged. See [the follow-on studies](followon/README.md) for methods, checks and reproduction commands.
+
 ## Quick check
 
 Needs Python 3.9 or later and nothing else. From the repository root:
